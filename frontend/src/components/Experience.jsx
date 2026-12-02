@@ -5,7 +5,7 @@ export default function Experience() {
   return (
     <section id="experience" className="py-24 relative bg-slate-950">
       <div className="container-custom">
-        
+
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-20">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-mono uppercase tracking-widest">
@@ -30,9 +30,8 @@ export default function Experience() {
               return (
                 <div
                   key={idx}
-                  className={`relative flex flex-col sm:flex-row items-center ${
-                    isEven ? 'sm:flex-row-reverse' : ''
-                  }`}
+                  className={`relative flex flex-col sm:flex-row items-center ${isEven ? 'sm:flex-row-reverse' : ''
+                    }`}
                 >
                   {/* Timeline Dot Indicator */}
                   <div className="absolute left-4 sm:left-1/2 top-6 -translate-x-1/2 z-20 flex items-center justify-center">
@@ -44,7 +43,7 @@ export default function Experience() {
                   {/* Timeline Card Content */}
                   <div className="w-full sm:w-[calc(50%-2.5rem)] ml-12 sm:ml-0">
                     <div className="glass-panel rounded-2xl p-6 sm:p-8 border border-slate-800 card-hover-effect space-y-4">
-                      
+
                       {/* Position & Company Header */}
                       <div className="space-y-1">
                         <div className="flex items-center justify-between flex-wrap gap-2">
@@ -79,19 +78,6 @@ export default function Experience() {
                             </li>
                           ))}
                         </ul>
-                      </div>
-
-                      {/* Key Achievements */}
-                      <div className="p-3.5 rounded-xl bg-cyan-950/30 border border-cyan-500/20 space-y-1.5">
-                        <div className="text-xs font-mono font-semibold text-cyan-300 flex items-center gap-1.5">
-                          <Award className="w-4 h-4 text-amber-400" />
-                          Key Achievement
-                        </div>
-                        {exp.achievements.map((ach, aIdx) => (
-                          <p key={aIdx} className="text-xs text-slate-300 leading-relaxed pl-5">
-                            • {ach}
-                          </p>
-                        ))}
                       </div>
 
                       {/* Tech Badges */}

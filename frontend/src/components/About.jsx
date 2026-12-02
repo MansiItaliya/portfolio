@@ -1,4 +1,4 @@
-import { CheckCircle2, Cloud, Code, Database, Download, ExternalLink, FileText, Layers, Shield, Zap } from 'lucide-react';
+import { Cloud, Code, Database, Download, ExternalLink, FileText, GraduationCap, Layers, Shield, Zap } from 'lucide-react';
 import { aboutData, developerInfo } from '../data/portfolioData';
 
 const iconMap = {
@@ -14,7 +14,7 @@ export default function About() {
   return (
     <section id="about" className="py-24 relative bg-slate-950/60 border-t border-slate-900">
       <div className="container-custom">
-        
+
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-mono uppercase tracking-widest">
@@ -30,7 +30,7 @@ export default function About() {
 
         {/* 2-Column Layout */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
-          
+
           {/* Column 1: Detailed Bio & Core Principles */}
           <div className="lg:col-span-6 flex flex-col justify-between space-y-6">
             <div className="glass-panel rounded-2xl p-8 space-y-6 h-full flex flex-col justify-between border-slate-800">
@@ -45,21 +45,27 @@ export default function About() {
                 </div>
               </div>
 
-              {/* Core Quality Checklist */}
-              <div className="pt-6 border-t border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-3">
-                {[
-                  "Clean Architecture & DDD",
-                  "Stateless OAuth2 & JWT Security",
-                  "PostgreSQL / MySQL Tuning",
-                  "Spring Boot 3 & Virtual Threads",
-                  "Production Deployment",
-                  "99.99% Production Uptime"
-                ].map((item, idx) => (
-                  <div key={idx} className="flex items-center gap-2 text-xs font-mono text-slate-300">
-                    <CheckCircle2 className="w-4 h-4 text-cyan-400 flex-shrink-0" />
-                    <span>{item}</span>
+              {/* Education */}
+              <div className="pt-6 border-t border-slate-800 space-y-3">
+                <div className="text-xs font-mono uppercase tracking-widest text-cyan-400">
+                  Education
+                </div>
+                <div className="flex items-start gap-3.5 p-4 rounded-xl bg-slate-900/50 border border-slate-800/80">
+                  <div className="p-2.5 rounded-lg bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 flex-shrink-0">
+                    <GraduationCap className="w-5 h-5" />
                   </div>
-                ))}
+                  <div className="space-y-1 min-w-0">
+                    <h4 className="text-sm sm:text-base font-bold text-white">
+                      Bachelor of Computer Applications (BCA)
+                    </h4>
+                    <p className="text-xs sm:text-sm text-slate-300">
+                      Veer Narmad South Gujarat University (VNSGU)
+                    </p>
+                    <p className="text-xs font-mono text-cyan-400/90">
+                      July 2025 - March 2026
+                    </p>
+                  </div>
+                </div>
               </div>
 
               {/* Resume Actions Bar */}

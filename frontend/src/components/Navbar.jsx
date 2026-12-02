@@ -1,4 +1,4 @@
-import { Cpu, Menu, Terminal, X } from 'lucide-react';
+import { Cpu, Mail, Menu, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 
 const navItems = [
@@ -8,8 +8,7 @@ const navItems = [
   { label: 'Skills', href: '#skills' },
   { label: 'Projects', href: '#projects' },
   { label: 'Architecture', href: '#architecture' },
-  { label: 'Production', href: '#production' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Production', href: '#production' }
 ];
 
 export default function Navbar() {
@@ -53,29 +52,26 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled
           ? 'bg-slate-950/85 backdrop-blur-md border-b border-slate-800/80 shadow-lg shadow-black/40 py-3.5'
           : 'bg-transparent py-5'
-      }`}
+        }`}
     >
-      <div className="container-custom flex items-center justify-between">
+      <div className="container-custom flex items-center justify-between md:grid md:grid-cols-[1fr_auto_1fr] md:gap-4">
         {/* Brand Logo */}
         <a
           href="#home"
           onClick={(e) => handleNavClick(e, '#home')}
-          className="flex items-center gap-2 text-lg font-mono font-bold tracking-tight text-slate-100 hover:text-cyan-400 transition-colors"
+          className="flex items-center gap-2 text-lg font-mono font-bold tracking-tight text-slate-100 hover:text-cyan-400 transition-colors whitespace-nowrap md:justify-self-start"
         >
           <div className="p-1.5 rounded-lg bg-cyan-500/10 border border-cyan-500/30 text-cyan-400">
             <Cpu className="w-5 h-5" />
           </div>
-          <span>
-            Java<span className="text-cyan-400">.Backend</span>
-          </span>
+          <span className="text-cyan-400">Mansi Italiya</span>
         </a>
 
         {/* Desktop Navigation Links */}
-        <nav className="hidden md:flex items-center gap-1 bg-slate-900/60 p-1.5 rounded-full border border-slate-800/80 backdrop-blur-sm">
+        <nav className="hidden md:flex items-center gap-0.5 lg:gap-1 bg-slate-900/60 p-1.5 rounded-full border border-slate-800/80 backdrop-blur-sm md:justify-self-center">
           {navItems.map((item) => {
             const isActive = activeSection === item.href.substring(1);
             return (
@@ -83,11 +79,10 @@ export default function Navbar() {
                 key={item.href}
                 href={item.href}
                 onClick={(e) => handleNavClick(e, item.href)}
-                className={`px-4 py-1.5 rounded-full text-xs font-medium transition-all duration-200 ${
-                  isActive
+                className={`px-2.5 lg:px-3.5 xl:px-4 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition-all duration-200 ${isActive
                     ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 shadow-sm shadow-cyan-500/20'
                     : 'text-slate-300 hover:text-slate-100 hover:bg-slate-800/50'
-                }`}
+                  }`}
               >
                 {item.label}
               </a>
@@ -96,14 +91,14 @@ export default function Navbar() {
         </nav>
 
         {/* Action Badge & Mobile Menu Button */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 md:justify-self-end">
           <a
             href="#contact"
             onClick={(e) => handleNavClick(e, '#contact')}
-            className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-md shadow-cyan-500/20 hover:shadow-cyan-500/40 hover:opacity-95 transition-all"
+            className="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-md shadow-cyan-500/20 hover:shadow-cyan-500/40 hover:opacity-95 transition-all whitespace-nowrap"
           >
-            <Terminal className="w-3.5 h-3.5" />
-            Hire Backend Engineer
+            <Mail className="w-3.5 h-3.5" />
+            Contact Me
           </a>
 
           <button
@@ -127,11 +122,10 @@ export default function Navbar() {
                   key={item.href}
                   href={item.href}
                   onClick={(e) => handleNavClick(e, item.href)}
-                  className={`px-4 py-3 rounded-lg text-sm font-medium transition-all ${
-                    isActive
+                  className={`px-4 py-3 rounded-lg text-sm font-medium transition-all ${isActive
                       ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30'
                       : 'text-slate-300 hover:bg-slate-900 hover:text-white'
-                  }`}
+                    }`}
                 >
                   {item.label}
                 </a>

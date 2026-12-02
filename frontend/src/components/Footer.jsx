@@ -12,18 +12,18 @@ export default function Footer() {
   return (
     <footer className="bg-slate-950 border-t border-slate-900 py-12 relative">
       <div className="container-custom space-y-8">
-        
+
         {/* Top Tier Footer */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6 pb-8 border-b border-slate-900">
-          
+
           {/* Logo & Brand */}
           <div className="flex items-center gap-2 text-lg font-mono font-bold text-slate-100">
             <div className="p-1.5 rounded-lg bg-cyan-500/10 border border-cyan-500/30 text-cyan-400">
               <Cpu className="w-5 h-5" />
             </div>
-            <span>
-              Java<span className="text-cyan-400">.Backend</span> Portfolio
-            </span>
+            {/* <span> */}
+            <span className="text-cyan-400">Mansi Italiya</span> Portfolio
+            {/* </span> */}
           </div>
 
           {/* Social Links */}
@@ -60,7 +60,7 @@ export default function Footer() {
         {/* Bottom Tier Copyright & Back To Top */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-400">
           <div>
-            © {new Date().getFullYear()} Java Backend Developer. Built with <span className="text-cyan-400">React.js</span> &amp; <span className="text-cyan-400">Spring Boot</span>.
+            © {new Date().getFullYear()} Mansi Italiya. All rights reserved.
           </div>
 
           <button

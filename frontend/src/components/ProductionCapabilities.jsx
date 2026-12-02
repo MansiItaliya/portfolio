@@ -5,7 +5,7 @@ export default function ProductionCapabilities() {
   return (
     <section id="production" className="py-24 relative bg-slate-950">
       <div className="container-custom">
-        
+
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-mono uppercase tracking-widest">
@@ -43,13 +43,6 @@ export default function ProductionCapabilities() {
                 <p className="text-xs text-slate-400 leading-relaxed">
                   {cap.desc}
                 </p>
-              </div>
-
-              <div className="pt-4 mt-2 border-t border-slate-800/60 flex items-center justify-between text-[11px] font-mono text-slate-500">
-                <span className="flex items-center gap-1 text-cyan-400">
-                  <ShieldCheck className="w-3.5 h-3.5" /> Ready
-                </span>
-                <span>Production Ready</span>
               </div>
             </div>
           ))}

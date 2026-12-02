@@ -15,7 +15,7 @@ export default function Skills() {
   return (
     <section id="skills" className="py-24 relative bg-slate-950/70 border-t border-slate-900">
       <div className="container-custom">
-        
+
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-mono uppercase tracking-widest">
@@ -33,11 +33,10 @@ export default function Skills() {
         <div className="flex flex-wrap items-center justify-center gap-2 mb-12">
           <button
             onClick={() => setActiveTab('all')}
-            className={`px-5 py-2.5 rounded-xl text-xs font-mono font-semibold transition-all ${
-              activeTab === 'all'
-                ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/50 shadow-md shadow-cyan-500/20'
-                : 'bg-slate-900/80 border border-slate-800 text-slate-400 hover:text-slate-200'
-            }`}
+            className={`px-5 py-2.5 rounded-xl text-xs font-mono font-semibold transition-all ${activeTab === 'all'
+              ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/50 shadow-md shadow-cyan-500/20'
+              : 'bg-slate-900/80 border border-slate-800 text-slate-400 hover:text-slate-200'
+              }`}
           >
             All Skills
           </button>
@@ -48,11 +47,10 @@ export default function Skills() {
               <button
                 key={cat.id}
                 onClick={() => setActiveTab(cat.id)}
-                className={`flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-mono font-semibold transition-all ${
-                  isActive
-                    ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/50 shadow-md shadow-cyan-500/20'
-                    : 'bg-slate-900/80 border border-slate-800 text-slate-400 hover:text-slate-200'
-                }`}
+                className={`flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-mono font-semibold transition-all ${isActive
+                  ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/50 shadow-md shadow-cyan-500/20'
+                  : 'bg-slate-900/80 border border-slate-800 text-slate-400 hover:text-slate-200'
+                  }`}
               >
                 <IconComp className={`w-4 h-4 ${cat.color}`} />
                 {cat.label}
@@ -85,9 +83,9 @@ export default function Skills() {
                           {category.label}
                         </h3>
                       </div>
-                      <span className="text-xs font-mono text-slate-400">
+                      {/* <span className="text-xs font-mono text-slate-400">
                         {items.length} items
-                      </span>
+                      </span> */}
                     </div>
 
                     {/* Skill Badges List */}
@@ -103,20 +101,10 @@ export default function Skills() {
                               {skill.name}
                             </span>
                           </div>
-                          <span className="text-[10px] font-mono font-medium px-2 py-0.5 rounded bg-slate-800/80 text-cyan-400 border border-slate-700">
-                            {skill.level}
-                          </span>
                         </div>
                       ))}
                     </div>
                   </div>
-
-                  <div className="pt-2 text-right">
-                    <span className="text-[10px] font-mono text-slate-500 uppercase tracking-widest flex items-center justify-end gap-1">
-                      <CheckCircle className="w-3 h-3 text-cyan-400" /> Production Verified
-                    </span>
-                  </div>
-
                 </div>
               );
             })}

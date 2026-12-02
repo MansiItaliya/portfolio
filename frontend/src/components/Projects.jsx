@@ -5,7 +5,7 @@ export default function Projects() {
   return (
     <section id="projects" className="py-24 relative bg-slate-950">
       <div className="container-custom">
-        
+
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-20">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-mono uppercase tracking-widest">
@@ -30,7 +30,7 @@ export default function Projects() {
               <div className={`absolute top-0 right-0 w-64 h-64 bg-gradient-to-bl ${project.highlightColor} rounded-full blur-3xl opacity-20 pointer-events-none group-hover:opacity-30 transition-opacity`}></div>
 
               <div className="space-y-6 relative z-10">
-                
+
                 {/* Header Badge & Title */}
                 <div className="space-y-2">
                   <div className="flex items-center justify-between">
@@ -99,15 +99,6 @@ export default function Projects() {
 
               {/* Card Footer Actions */}
               <div className="flex items-center gap-3 pt-6 mt-6 border-t border-slate-800 relative z-10">
-                <a
-                  href={project.githubUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-mono text-xs font-semibold bg-slate-900 border border-slate-800 text-slate-200 hover:bg-slate-800 hover:border-slate-700 hover:text-white transition-all"
-                >
-                  <Github className="w-4 h-4 text-slate-300" />
-                  GitHub Code
-                </a>
 
                 {project.liveUrl && (
                   <a

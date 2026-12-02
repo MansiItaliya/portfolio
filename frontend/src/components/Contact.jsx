@@ -1,4 +1,4 @@
-import { AlertCircle, AtSign, CheckCircle2, Github, Linkedin, Loader2, Mail, MessageSquare, Send, Tag, User } from 'lucide-react';
+import { AlertCircle, AtSign, CheckCircle2, Github, Linkedin, Loader2, Mail, MapPin, MessageSquare, Send, Tag, User } from 'lucide-react';
 import { useState } from 'react';
 import { developerInfo } from '../data/portfolioData';
 
@@ -86,7 +86,7 @@ export default function Contact() {
   return (
     <section id="contact" className="py-24 relative bg-slate-950/80 border-t border-slate-900">
       <div className="container-custom">
-        
+
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-mono uppercase tracking-widest">
@@ -100,13 +100,13 @@ export default function Contact() {
           </p>
         </div>
 
-        {/* Contact Form & Contact Details Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 max-w-5xl mx-auto">
-          
-          {/* Left Column: Direct Contact Info */}
-          <div className="lg:col-span-5 space-y-6">
-            <div className="glass-panel rounded-2xl p-8 border border-slate-800 space-y-6 h-full flex flex-col justify-between">
-              
+        {/* Contact Details Card (Centered while form is disabled) */}
+        <div className="max-w-xl mx-auto">
+
+          {/* Direct Contact Info */}
+          <div className="space-y-6">
+            <div className="glass-panel rounded-2xl p-6 sm:p-8 border border-slate-800 space-y-6 flex flex-col justify-between">
+
               <div className="space-y-6">
                 <h3 className="text-xl font-bold text-white">
                   Contact Information
@@ -117,38 +117,50 @@ export default function Contact() {
 
                 <div className="space-y-4 pt-2">
                   <div className="flex items-center gap-4 p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
-                    <div className="p-3 rounded-lg bg-cyan-500/10 border border-cyan-500/30 text-cyan-400">
+                    <div className="p-3 rounded-lg bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 flex-shrink-0">
                       <Mail className="w-5 h-5" />
                     </div>
-                    <div>
+                    <div className="min-w-0">
                       <div className="text-[11px] font-mono text-slate-400">Direct Email</div>
-                      <a href={`mailto:${developerInfo.email}`} className="text-sm font-semibold text-white hover:text-cyan-300 transition-colors">
+                      <a href={`mailto:${developerInfo.email}`} className="text-sm font-semibold text-white hover:text-cyan-300 transition-colors break-all">
                         {developerInfo.email}
                       </a>
                     </div>
                   </div>
 
                   <div className="flex items-center gap-4 p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
-                    <div className="p-3 rounded-lg bg-indigo-500/10 border border-indigo-500/30 text-indigo-400">
+                    <div className="p-3 rounded-lg bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 flex-shrink-0">
                       <Github className="w-5 h-5" />
                     </div>
-                    <div>
+                    <div className="min-w-0">
                       <div className="text-[11px] font-mono text-slate-400">GitHub Repository</div>
-                      <a href={developerInfo.github} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-white hover:text-cyan-300 transition-colors">
+                      <a href={developerInfo.github} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-white hover:text-cyan-300 transition-colors break-all">
                         github.com
                       </a>
                     </div>
                   </div>
 
                   <div className="flex items-center gap-4 p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
-                    <div className="p-3 rounded-lg bg-blue-500/10 border border-blue-500/30 text-blue-400">
+                    <div className="p-3 rounded-lg bg-blue-500/10 border border-blue-500/30 text-blue-400 flex-shrink-0">
                       <Linkedin className="w-5 h-5" />
                     </div>
-                    <div>
+                    <div className="min-w-0">
                       <div className="text-[11px] font-mono text-slate-400">LinkedIn Profile</div>
-                      <a href={developerInfo.linkedin} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-white hover:text-cyan-300 transition-colors">
+                      <a href={developerInfo.linkedin} target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-white hover:text-cyan-300 transition-colors break-all">
                         linkedin.com
                       </a>
+                    </div>
+                  </div>
+
+                  <div className="flex items-center gap-4 p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">
+                    <div className="p-3 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex-shrink-0">
+                      <MapPin className="w-5 h-5" />
+                    </div>
+                    <div className="min-w-0">
+                      <div className="text-[11px] font-mono text-slate-400">Location</div>
+                      <div className="text-sm font-semibold text-white">
+                        Surat, Gujarat, India
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -164,11 +176,11 @@ export default function Contact() {
           </div>
 
           {/* Right Column: React Contact Form */}
-          <div className="lg:col-span-7">
-            <div className="glass-panel rounded-2xl p-8 border border-slate-800 shadow-2xl">
-              
-              {/* Alert Message Banners */}
-              {submitStatus === 'success' && (
+          {/* <div className="lg:col-span-7">
+            <div className="glass-panel rounded-2xl p-8 border border-slate-800 shadow-2xl"> */}
+
+          {/* Alert Message Banners */}
+          {/* {submitStatus === 'success' && (
                 <div className="mb-6 p-4 rounded-xl bg-emerald-950/60 border border-emerald-500/40 text-emerald-300 text-sm flex items-start gap-3 animate-fadeIn">
                   <CheckCircle2 className="w-5 h-5 text-emerald-400 flex-shrink-0 mt-0.5" />
                   <div>
@@ -176,9 +188,9 @@ export default function Contact() {
                     <div>{statusMessage}</div>
                   </div>
                 </div>
-              )}
+              )} */}
 
-              {submitStatus === 'error' && (
+          {/* {submitStatus === 'error' && (
                 <div className="mb-6 p-4 rounded-xl bg-rose-950/60 border border-rose-500/40 text-rose-300 text-sm flex items-start gap-3 animate-fadeIn">
                   <AlertCircle className="w-5 h-5 text-rose-400 flex-shrink-0 mt-0.5" />
                   <div>
@@ -188,10 +200,10 @@ export default function Contact() {
                 </div>
               )}
 
-              <form onSubmit={handleSubmit} className="space-y-5">
-                 
-                {/* Name & Email Fields */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <form onSubmit={handleSubmit} className="space-y-5"> */}
+
+          {/* Name & Email Fields */}
+          {/* <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div className="space-y-1.5">
                     <label className="text-xs font-mono font-medium text-slate-300 flex items-center gap-1.5">
                       <User className="w-3.5 h-3.5 text-cyan-400" />
@@ -231,10 +243,10 @@ export default function Contact() {
                       <span className="text-[11px] text-rose-400 font-mono">{formErrors.email}</span>
                     )}
                   </div>
-                </div>
+                </div> */}
 
-                {/* Subject Field */}
-                <div className="space-y-1.5">
+          {/* Subject Field */}
+          {/* <div className="space-y-1.5">
                   <label className="text-xs font-mono font-medium text-slate-300 flex items-center gap-1.5">
                     <Tag className="w-3.5 h-3.5 text-cyan-400" />
                     Subject <span className="text-rose-400">*</span>
@@ -252,10 +264,10 @@ export default function Contact() {
                   {formErrors.subject && (
                     <span className="text-[11px] text-rose-400 font-mono">{formErrors.subject}</span>
                   )}
-                </div>
+                </div> */}
 
-                {/* Message Field */}
-                <div className="space-y-1.5">
+          {/* Message Field */}
+          {/* <div className="space-y-1.5">
                   <label className="text-xs font-mono font-medium text-slate-300 flex items-center gap-1.5">
                     <MessageSquare className="w-3.5 h-3.5 text-cyan-400" />
                     Message <span className="text-rose-400">*</span>
@@ -273,10 +285,10 @@ export default function Contact() {
                   {formErrors.message && (
                     <span className="text-[11px] text-rose-400 font-mono">{formErrors.message}</span>
                   )}
-                </div>
+                </div> */}
 
-                {/* Submit Button */}
-                <button
+          {/* Submit Button */}
+          {/* <button
                   type="submit"
                   disabled={isSubmitting}
                   className="w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-semibold text-sm bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40 hover:opacity-95 disabled:opacity-50 transition-all duration-200"
@@ -297,7 +309,7 @@ export default function Contact() {
               </form>
 
             </div>
-          </div>
+          </div> */}
 
         </div>
 

@@ -11,9 +11,7 @@ export const developerInfo = {
   location: "Remote / Worldwide",
   stats: [
     { label: "Years Experience", value: "1+" },
-    { label: "Production Services", value: "3+" },
-    { label: "API Requests / Day", value: "50k+" },
-    { label: "Uptime Commitment", value: "99.99%" }
+    { label: "Production Services", value: "4+" }
   ]
 };
 
@@ -56,7 +54,7 @@ export const experienceData = [
   {
     company: " Slash Star",
     position: "Java Backend Engineer",
-    duration: "2025 - Present",
+    duration: "Dec 2025 - Dec 2026",
     location: "Surat, Gujarat (In-Office)",
     responsibilities: [
       "Architected and developed scalable, high-performance backend services using Java, Spring Boot, PostgreSQL, and MySQL.",
@@ -65,11 +63,7 @@ export const experienceData = [
       "Optimized database queries, background processing, and API performance while ensuring data consistency through idempotency, optimistic locking, and reliable error handling.",
       "Managed production deployments, monitoring, and troubleshooting across Linux/AWS environments using Docker, Nginx, systemd, Git, and SSL."
     ],
-    technologies: ["Java 21", "Spring Boot", "Spring Security", "PostgreSQL", "Stripe API", "Docker", "AWS", "Firebase", "Nginx", "Linux"],
-    achievements: [
-      "Successfully processed over $15k in subscription revenue with zero transaction loss.",
-      "Reduced system memory footprint by 35% through Virtual Threads (Project Loom) implementation."
-    ]
+    technologies: ["Java 21", "Spring Boot", "Spring Security", "PostgreSQL", "Stripe API", "In App Purchase", "Rest APIs", "OAuth2", "Docker", "AWS", "Firebase", "Nginx", "Linux", "AI Integrations"]
   }
   // {
   //   company: "NextGen Mobility & SaaS",
@@ -82,11 +76,7 @@ export const experienceData = [
   //     "Integrated Firebase Cloud Messaging (FCM) for async push notification delivery with dead-letter queue retries.",
   //     "Maintained Linux server instances, Nginx load balancing, and systemd service management."
   //   ],
-  //   technologies: ["Java 17", "Spring Boot", "Spring Data JPA", "MySQL", "Redis", "Firebase", "Nginx", "Linux"],
-  //   achievements: [
-  //     "Scaled push notification pipeline to deliver 2M+ notifications daily under 200ms latency.",
-  //     "Refactored legacy monolith into modular Spring Boot starter services."
-  //   ]
+  //   technologies: ["Java 17", "Spring Boot", "Spring Data JPA", "MySQL", "Redis", "Firebase", "Nginx", "Linux"]
   // },
   // {
   //   company: "CloudData Solutions",
@@ -98,44 +88,42 @@ export const experienceData = [
   //     "Created automated integration test suites using JUnit 5, Testcontainers, and Mockito.",
   //     "Collaborated with frontend engineering teams to define OpenAPI/Swagger API contracts."
   //   ],
-  //   technologies: ["Java 11", "Spring Boot", "Hibernate", "PostgreSQL", "JUnit 5", "REST APIs", "Git"],
-  //   achievements: [
-  //     "Achieved 90%+ backend unit test coverage across 15 core microservices."
-  //   ]
+  //   technologies: ["Java 11", "Spring Boot", "Hibernate", "PostgreSQL", "JUnit 5", "REST APIs", "Git"]
   // }
 ];
 
 export const skillsData = {
   backend: [
-    { name: "Java 21", level: "Expert", icon: "☕" },
-    { name: "Spring Boot", level: "Expert", icon: "🍃" },
-    { name: "Spring Security", level: "Advanced", icon: "🔒" },
-    { name: "REST APIs", level: "Expert", icon: "🌐" },
-    { name: "JWT", level: "Advanced", icon: "🔑" },
-    { name: "Hibernate / JPA", level: "Expert", icon: "🗄️" }
+    { name: "Java 21", icon: "☕" },
+    { name: "Spring Boot", icon: "🍃" },
+    { name: "Spring Security", icon: "🔒" },
+    { name: "REST APIs", icon: "🌐" },
+    { name: "JWT", icon: "🔑" },
+    { name: "Hibernate / JPA", icon: "🗄️" },
+    { name: "Exception Handling & Logging", icon: "🗄️" }
   ],
   database: [
-    { name: "PostgreSQL", level: "Expert", icon: "🐘" },
-    { name: "MySQL", level: "Advanced", icon: "🐬" },
-    { name: "SQL & Indexing", level: "Expert", icon: "📊" },
-    { name: "Redis Caching", level: "Advanced", icon: "⚡" }
+    { name: "PostgreSQL", icon: "🐘" },
+    { name: "MySQL", icon: "🐬" },
+    { name: "SQL & Indexing", icon: "📊" }
+    // { name: "Redis Caching", icon: "⚡" }
   ],
   devops: [
-    { name: "AWS (EC2, S3)", level: "Advanced", icon: "☁️" },
-    { name: "Docker & Compose", level: "Advanced", icon: "🐳" },
-    { name: "Linux & Shell", level: "Advanced", icon: "🐧" },
-    { name: "Nginx", level: "Advanced", icon: "⚙️" },
-    { name: "systemd", level: "Advanced", icon: "🛠️" },
-    { name: "Git & GitHub", level: "Expert", icon: "🌿" }
+    { name: "AWS (EC2, S3)", icon: "☁️" },
+    { name: "Docker & Compose", icon: "🐳" },
+    { name: "Linux & Shell", icon: "🐧" },
+    { name: "Nginx", icon: "⚙️" },
+    { name: "systemd", icon: "🛠️" },
+    { name: "Git & GitHub", icon: "🌿" }
   ],
   integrations: [
-    { name: "Stripe SDK", level: "Advanced", icon: "💳" },
-    { name: "Apple App Store", level: "Advanced", icon: "🍏" },
-    { name: "Google Play Billing", level: "Advanced", icon: "▶️" },
-    { name: "Firebase (FCM)", level: "Advanced", icon: "🔥" },
-    { name: "Google OAuth", level: "Advanced", icon: "🔐" },
-    { name: "AI APIs (OpenAI)", level: "Advanced", icon: "🤖" },
-    { name: "Email Services (SMTP)", level: "Expert", icon: "✉️" }
+    { name: "Stripe API & Webhooks", icon: "💳" },
+    { name: "Apple In-App Purchases", icon: "🍏" },
+    { name: "Google Play Billing", icon: "▶️" },
+    { name: "Firebase (FCM)", icon: "🔥" },
+    { name: "Social Login", icon: "🔐" },
+    { name: "AI APIs", icon: "🤖" },
+    { name: "AWS SES & SMTP", icon: "✉️" }
   ]
 };
 
@@ -155,9 +143,9 @@ export const projectsData = [
       "Automated transaction summary email notifications",
       "AI-powered financial insights and spending anomaly alerts"
     ],
-    technologies: ["Java 21", "Spring Boot", "Spring Security", "PostgreSQL", "Plaid API", "Apple App Store API", "AI API"],
+    technologies: ["Java 17", "Spring Boot", "Spring Security", "PostgreSQL", "Plaid API", "In App Purchase", "JWT", "OAuth2", "AI API", "AWS SES", "Firebase FCM"],
     githubUrl: "https://github.com",
-    liveUrl: "https://themmanager.com/",
+    liveUrl: "https://play.google.com/store/apps/details?id=money.budget.planner.tracker",
     highlightColor: "from-cyan-500/20 to-blue-500/20"
   },
   {
@@ -165,15 +153,15 @@ export const projectsData = [
     title: "Stepper - Pedometer & Steps",
     badge: "High-Concurrency Social",
     description: "Gamified step-tracking and wellness competition backend supporting thousands of simultaneous step sync events, group leaderboards, and live notifications.",
-    problemSolved: "Resolved high-concurrency database lock contention during daily step sync surges by implementing async Redis leaderboard queues.",
+    problemSolved: "Resolved high-concurrency database lock contention during daily step sync surges by implementing async leaderboard queues.",
     features: [
       "Custom user challenge creation & invitation code generator",
       "Group participant management and permissions",
       "Automated daily step tracking data ingestion API",
-      "Sub-millisecond real-time global leaderboards powered by Redis",
+      "Sub-millisecond real-time global leaderboards",
       "Firebase Cloud Messaging (FCM) push notification triggers for goal completion"
     ],
-    technologies: ["Java 21", "Spring Boot", "Firebase FCM", "PostgreSQL", "Spring oauth2", "Docker"],
+    technologies: ["Java 21", "Spring Boot", "Firebase FCM", "PostgreSQL", "Spring oauth2", "Docker", "In App Purchase"],
     githubUrl: "https://github.com",
     liveUrl: "https://play.google.com/store/apps/details?id=free.step.counter",
     highlightColor: "from-indigo-500/20 to-purple-500/20"
@@ -189,10 +177,9 @@ export const projectsData = [
       "Async report generation on a dedicated thread pool, with FCM push notifications on completion",
       "Scheduled recovery job re-queues pending reports after restarts using images saved on disk",
       "Stripe and Apple App Store subscriptions and credit packs with idempotent, event-logged webhooks",
-      "Google and Apple Sign-In with stateless JWT sessions",
-      "Apple Search Ads sync every 30 minutes with retry, backoff and PostgreSQL upserts"
+      "Google and Apple Sign-In with stateless JWT sessions"
     ],
-    technologies: ["Java 21", "Spring Boot", "Spring Security", "JWT", "PostgreSQL", "Claude API", "Gemini API", "OpenAI API", "Stripe", "Apple App Store API", "Apple Search Ads API", "Firebase FCM", "Swagger/OpenAPI"],
+    technologies: ["Java 21", "Spring Boot", "Spring Security", "JWT", "PostgreSQL", "Claude API", "Gemini API", "OpenAI API", "Stripe", "Apple App Store API", "Firebase FCM"],
     githubUrl: "https://github.com",
     liveUrl: "https://apps.apple.com/us/app/watchpoint-watch-check/id6775457953",
     highlightColor: "from-emerald-500/20 to-teal-500/20"
@@ -219,7 +206,7 @@ export const architectureData = {
       step: "03",
       title: "Spring Security / JWT / OAuth2",
       tech: "Filter Chain",
-      desc: "Intercepts requests, validates Bearer JWT tokens, enforces RBAC roles, and blocks malicious traffic."
+      desc: "Intercepts requests, validates Bearer JWT tokens, roles, and blocks malicious traffic."
     },
     {
       step: "04",
@@ -231,7 +218,7 @@ export const architectureData = {
       step: "05",
       title: "Repository Layer",
       tech: "Spring Data JPA / Hibernate",
-      desc: "Executes type-safe database queries, manages ORM mapping, and optimizes connection pools (HikariCP)."
+      desc: "Executes type-safe database queries, manages ORM mapping, and optimizes connection pools."
     },
     {
       step: "06",
@@ -239,26 +226,10 @@ export const architectureData = {
       tech: "PostgreSQL / MySQL",
       desc: "Stores persistent relational data with strict constraints, indexes, and ACID compliance."
     }
-  ],
-  externalIntegrations: [
-    { name: "Stripe", role: "Payment Processing & Webhooks", color: "text-indigo-400" },
-    { name: "Firebase FCM", role: "Mobile Push Notifications", color: "text-amber-400" },
-    { name: "AWS Infrastructure", role: "EC2, S3 Storage & Route53", color: "text-orange-400" },
-    { name: "AI APIs (OpenAI, Gemini,CLAUDE)", role: "Async Intelligent Document Auditing", color: "text-emerald-400" },
-    { name: "Apple App Store", role: "In-App Purchase Validation", color: "text-slate-300" },
-    { name: "Email Services", role: "SMTP Transactional Mail Notifications", color: "text-cyan-400" }
   ]
 };
 
 export const productionCapabilities = [
-  { title: "REST API Development", desc: "Designing clean, versioned, RESTful APIs following RFC specs and OpenAPI standards.", icon: "🌐" },
-  { title: "Authentication & JWT", desc: "Stateless JWT auth, OAuth2 flows, password hashing, and Spring Security filters.", icon: "🔑" },
-  { title: "Database Design", desc: "Relational schema modeling, index optimization, execution plan analysis, and ORM caching.", icon: "🗄️" },
-  { title: "Payment Integrations", desc: "Stripe payment intents, subscriptions, webhooks, and failure retries.", icon: "💳" },
-  { title: "Subscription Systems", desc: "Handling tier upgrades, grace periods, dunning logic, and entitlement management.", icon: "🔄" },
-  { title: "Email Notification Systems", desc: "Transactional HTML email dispatching using JavaMailSender with resilient fallback logging.", icon: "✉️" },
-  { title: "Push Notification Pipelines", desc: "Integrating Firebase Admin SDK for asynchronous bulk push notifications to mobile devices.", icon: "📲" },
-  { title: "Third-Party API Integration", desc: "Building resilient REST clients with RestTemplate / WebClient, timeout management, and retry logic.", icon: "🔌" },
   { title: "Docker Deployment", desc: "Writing multi-stage Dockerfiles for minimal production JVM container footprints.", icon: "🐳" },
   { title: "Linux Server Deployment", desc: "Configuring Ubuntu server environments, SSH security, firewall rules, and directory permissions.", icon: "🐧" },
   { title: "Nginx Reverse Proxy", desc: "Setting up single-domain Nginx proxying for SPA routing, SSL termination, and rate limiting.", icon: "⚡" },
