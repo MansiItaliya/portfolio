@@ -12,13 +12,13 @@ export default function Architecture() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-mono uppercase tracking-widest">
-            System Topology
+            Architecture
           </div>
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
             Backend Architecture <span className="text-cyan-400">&amp; Request Flow</span>
           </h2>
           <p className="text-slate-400 text-base sm:text-lg">
-            High-availability, layered Spring Boot architecture driving modern microservices and API integrations.
+            Exploring layered Spring Boot architecture, from API requests and security filters to business logic and database operations.
           </p>
         </div>
 

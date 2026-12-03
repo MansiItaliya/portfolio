@@ -96,7 +96,7 @@ export default function Contact() {
             Let's Build Something <span className="text-cyan-400">Exceptional</span>
           </h2>
           <p className="text-slate-400 text-base sm:text-lg">
-            Have a project in mind, a job opportunity, or need architecture consultation? Send a message directly to my backend API.
+            Open to Java backend development opportunities and technical discussions. Feel free to connect.
           </p>
         </div>
 
@@ -111,9 +111,6 @@ export default function Contact() {
                 <h3 className="text-xl font-bold text-white">
                   Contact Information
                 </h3>
-                <p className="text-slate-300 text-sm leading-relaxed">
-                  I am available for Java backend engineering roles, microservice migrations, and technical consulting.
-                </p>
 
                 <div className="space-y-4 pt-2">
                   <div className="flex items-center gap-4 p-3.5 rounded-xl bg-slate-900/80 border border-slate-800">

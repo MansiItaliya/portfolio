@@ -30,13 +30,13 @@ export default function Hero() {
           </div>
 
           {/* Short Bio */}
-          <p className="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+          <p className="text-base sm:text-lg text-slate-300 max-w-4xl leading-relaxed">
             {developerInfo.bio}
           </p>
 
           {/* Key Tech Badges */}
           <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
-            {['Java 21', 'Spring Boot 3', 'Spring Security', 'PostgreSQL', 'Docker', 'AWS'].map((tech) => (
+            {['Java 21', 'Spring Boot 3', 'Spring Security', 'PostgreSQL', 'AWS'].map((tech) => (
               <span
                 key={tech}
                 className="px-3 py-1 rounded-md bg-slate-900/80 border border-slate-800 text-slate-300 text-xs font-mono flex items-center gap-1.5"

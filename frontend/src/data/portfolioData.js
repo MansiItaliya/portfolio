@@ -3,7 +3,7 @@ export const developerInfo = {
   role: "Java Backend Engineer & Architect",
   title: "Java Backend Developer",
   subtitle: "Building scalable, secure and production-ready backend systems with Java and Spring Boot.",
-  bio: "Passionate software engineer specializing in resilient Java microservices, high-throughput REST APIs, Spring Boot architecture, relational database design, and cloud deployments. Proven track record of architecting mission-critical production backends supporting thousands of concurrent transactions.",
+  bio: "Passionate Java Backend Developer specializing in building scalable and secure backend applications using Java, Spring Boot, REST APIs, and relational databases. Experienced in developing production-ready services, implementing JWT authentication, integrating third-party APIs, and deploying applications using Docker and Linux environments. Focused on writing clean, maintainable code and delivering reliable backend solutions.",
   status: "Available for Roles & Architecture Consulting",
   github: "https://github.com/MansiItaliya/",
   linkedin: "https://www.linkedin.com/in/mansiitaliya",
@@ -16,11 +16,11 @@ export const developerInfo = {
 };
 
 export const aboutData = {
-  headline: "Architecting High-Performance, Production-Grade Java Backends",
+  headline: "Building Reliable, Scalable Java Backend Systems",
   paragraphs: [
-    "I am a specialized Java Backend Developer focused on designing and delivering enterprise-grade backend infrastructure. My core expertise centers on Java 21, Spring Boot, Spring Security, database optimization, and cloud-native containerized deployments.",
-    "Over the years, I have architected and maintained end-to-end backend ecosystems handling complex financial transactions, real-time push notification pipelines, AI model integration workers, and subscription management platforms across iOS, Android, and Web clients.",
-    "I prioritize clean architecture, domain-driven design, comprehensive unit/integration testing, strict security standards (OAuth2, JWT), and Handled production deployment."
+    "I'm a Java Backend Developer with hands-on experience designing, developing, and maintaining backend applications using Java 21, Spring Boot, Spring Security, and PostgreSQL. My expertise includes building RESTful APIs, implementing secure authentication and authorization, and integrating third-party services.",
+    "Through my professional experience and projects, I've worked on financial management systems, subscription platforms, email and push notification services, social authentication, and AI-powered integrations across web and mobile applications.",
+    "I focus on clean architecture, maintainable code, efficient database design, API security, and reliable production deployments. My goal is to develop backend solutions that are secure, scalable, and practical for real-world applications."
   ],
   pillars: [
     {
@@ -58,7 +58,7 @@ export const experienceData = [
     location: "Surat, Gujarat (In-Office)",
     responsibilities: [
       "Architected and developed scalable, high-performance backend services using Java, Spring Boot, PostgreSQL, and MySQL.",
-      "Engineered payment and subscription ecosystems integrating Stripe, Apple App Store, and Google Play with robust webhook processing and lifecycle management.",
+      "Implemented payment and subscription ecosystems integrating Stripe, Apple App Store, and Google Play with robust webhook processing and lifecycle management.",
       "Developed AI-powered backend workflows using Claude, Gemini, and OpenAI, implementing asynchronous processing, model fallback, scheduled recovery, and Firebase notifications.",
       "Optimized database queries, background processing, and API performance while ensuring data consistency through idempotency, optimistic locking, and reliable error handling.",
       "Managed production deployments, monitoring, and troubleshooting across Linux/AWS environments using Docker, Nginx, systemd, Git, and SSL."

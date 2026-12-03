@@ -9,14 +9,13 @@ export default function ProductionCapabilities() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-mono uppercase tracking-widest">
-            Engineering Mastery
+            Production
           </div>
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
-            Production-Grade <span className="text-cyan-400">Capabilities</span>
+            Deployment <span className="text-cyan-400">& Production</span>
           </h2>
           <p className="text-slate-400 text-base sm:text-lg">
-            End-to-end expertise spanning backend coding, security standards, cloud hosting, and continuous deployment.
-          </p>
+            Deploying and maintaining applications using Docker, Linux, Nginx, and AWS, including server configuration.          </p>
         </div>
 
         {/* 14 Production Capability Cards Grid */}

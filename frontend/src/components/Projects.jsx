@@ -9,14 +9,13 @@ export default function Projects() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-20">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-mono uppercase tracking-widest">
-            Production Showcase
+            Projects
           </div>
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
             Featured <span className="text-cyan-400">Backend Projects</span>
           </h2>
           <p className="text-slate-400 text-base sm:text-lg">
-            Real-world backend systems and SaaS applications engineered for high performance, fault tolerance, and security.
-          </p>
+            Exploring real-world backend applications, AI integrations, payments, and automation.          </p>
         </div>
 
         {/* Project Cards Grid */}
@@ -33,14 +32,14 @@ export default function Projects() {
 
                 {/* Header Badge & Title */}
                 <div className="space-y-2">
-                  <div className="flex items-center justify-between">
+                  {/* <div className="flex items-center justify-between">
                     <span className="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-cyan-500/10 text-cyan-400 border border-cyan-500/30">
                       {project.badge}
                     </span>
                     <span className="text-xs font-mono text-slate-500 flex items-center gap-1">
                       <Cpu className="w-3.5 h-3.5 text-cyan-400" /> Java 21 Engine
                     </span>
-                  </div>
+                  </div> */}
 
                   <h3 className="text-2xl font-bold text-white group-hover:text-cyan-300 transition-colors">
                     {project.title}

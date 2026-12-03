@@ -9,14 +9,13 @@ export default function Experience() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-20">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-mono uppercase tracking-widest">
-            Career Journey
+            Experience
           </div>
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
             Professional <span className="text-cyan-400">Work Experience</span>
           </h2>
           <p className="text-slate-400 text-base sm:text-lg">
-            Track record of driving backend architecture, building mission-critical services, and leading engineering projects.
-          </p>
+            Hands-on experience developing Java Spring Boot applications, designing REST APIs, integrating third-party services, and implementing backend features for real-world applications.          </p>
         </div>
 
         {/* Vertical Timeline */}

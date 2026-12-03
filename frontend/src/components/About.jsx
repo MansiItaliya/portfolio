@@ -18,13 +18,13 @@ export default function About() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-mono uppercase tracking-widest">
-            Profile & Expertise
+            About
           </div>
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
-            About My <span className="text-cyan-400">Engineering Philosophy</span>
+            About My <span className="text-cyan-400">Engineering</span>
           </h2>
           <p className="text-slate-400 text-base sm:text-lg">
-            Delivering robust, testable, and highly secure Java backend infrastructure built for performance under scale.
+            Building secure, reliable, and maintainable Java backend applications.
           </p>
         </div>
 

@@ -19,13 +19,13 @@ export default function Skills() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-mono uppercase tracking-widest">
-            Core Competencies
+            Technical Skills
           </div>
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-white">
-            Technical <span className="text-cyan-400">Skills & Tooling</span>
+            Technical <span className="text-cyan-400">Skills & Tools</span>
           </h2>
           <p className="text-slate-400 text-base sm:text-lg">
-            Production-tested stack focused on high-concurrency Java microservices, resilient data storage, and cloud operations.
+            Technologies and tools I use to build secure, scalable backend applications and manage production deployments.
           </p>
         </div>
 
