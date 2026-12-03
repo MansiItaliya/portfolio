@@ -132,7 +132,7 @@ export const projectsData = [
     id: "money-manager",
     title: "Money Manager",
     badge: "Financial SaaS",
-    description: "Enterprise personal finance management backend engine handling automated expense tracking, multi-account currency conversion, and recurring subscription billing.",
+    description: "Personal finance management platform handling automated expense tracking, multi-account currency conversion, and recurring subscription billing.",
     problemSolved: "Users needed a secure unified engine to track multi-platform expenses and recurring subscriptions with real-time iOS/Android sync without losing data integrity.",
     features: [
       "Personal finance & category budget tracking",
@@ -152,16 +152,17 @@ export const projectsData = [
     id: "stepper",
     title: "Stepper - Pedometer & Steps",
     badge: "High-Concurrency Social",
-    description: "Gamified step-tracking and wellness competition backend supporting thousands of simultaneous step sync events, group leaderboards, and live notifications.",
+    description: "Gamified step-tracking and wellness competition backend supporting Daily step synchronization, group leaderboards, and live notifications.",
     problemSolved: "Resolved high-concurrency database lock contention during daily step sync surges by implementing async leaderboard queues.",
     features: [
-      "Custom user challenge creation & invitation code generator",
+      "Custom user challenge creation & invitation management",
       "Group participant management and permissions",
-      "Automated daily step tracking data ingestion API",
-      "Sub-millisecond real-time global leaderboards",
-      "Firebase Cloud Messaging (FCM) push notification triggers for goal completion"
+      "Automated daily steps tracking synchronization APIs",
+      "Real-time global leaderboard processing and ranking",
+      "Firebase Cloud Messaging notifications.",
+      "Challenge progress tracking and subscription management."
     ],
-    technologies: ["Java 21", "Spring Boot", "Firebase FCM", "PostgreSQL", "Spring oauth2", "Docker", "In App Purchase"],
+    technologies: ["Java 21", "Spring Boot", "Firebase FCM", "PostgreSQL", "Spring Security OAuth2", "Docker", "In App Purchase"],
     githubUrl: "https://github.com",
     liveUrl: "https://play.google.com/store/apps/details?id=free.step.counter",
     highlightColor: "from-indigo-500/20 to-purple-500/20"
@@ -170,10 +171,10 @@ export const projectsData = [
     id: "watchcert-ai",
     title: "WatchCert AI",
     badge: "AI Watch Authentication",
-    description: "AI-powered watch identification and authentication backend that turns photos into detailed reports, with multi-LLM fallback, async processing, and Stripe/Apple subscriptions.",
-    problemSolved: "Identifying and authenticating a watch normally needs an expert. WatchCert turns four photos into a structured report, and automatic model fallback keeps results flowing when an AI provider fails.",
+    description: "AI-powered watch identification and authentication backend that turns images into detailed reports, with multi-LLM fallback, async processing, and Stripe/Apple subscriptions.",
+    problemSolved: "Identifying and authenticating a watch normally needs an expert. WatchCert turns four images into a structured report, and automatic model fallback keeps results flowing when an AI provider fails.",
     features: [
-      "Watch identification from photos via a multi-LLM pipeline (Claude, Gemini, OpenAI) with automatic retry and fallback",
+      "Watch identification from images via a multi-LLM pipeline (Claude, Gemini, OpenAI) with automatic retry and fallback",
       "Async report generation on a dedicated thread pool, with FCM push notifications on completion",
       "Scheduled recovery job re-queues pending reports after restarts using images saved on disk",
       "Stripe and Apple App Store subscriptions and credit packs with idempotent, event-logged webhooks",
