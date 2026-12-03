@@ -1,5 +1,6 @@
-import { ArrowUp, Cpu, Github, Linkedin, Mail } from 'lucide-react';
+import { ArrowUp, Github, Linkedin, Mail } from 'lucide-react';
 import { developerInfo } from '../data/portfolioData';
+import BrandLogo from './BrandLogo';
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -17,14 +18,7 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6 pb-8 border-b border-slate-900">
 
           {/* Logo & Brand */}
-          <div className="flex items-center gap-2 text-lg font-mono font-bold text-slate-100">
-            <div className="p-1.5 rounded-lg bg-cyan-500/10 border border-cyan-500/30 text-cyan-400">
-              <Cpu className="w-5 h-5" />
-            </div>
-            {/* <span> */}
-            <span className="text-cyan-400">Mansi Italiya</span> Portfolio
-            {/* </span> */}
-          </div>
+          <BrandLogo suffix="Portfolio" />
 
           {/* Social Links */}
           <div className="flex items-center gap-4">

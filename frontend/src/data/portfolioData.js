@@ -143,7 +143,7 @@ export const projectsData = [
       "Automated transaction summary email notifications",
       "AI-powered financial insights and spending anomaly alerts"
     ],
-    technologies: ["Java 17", "Spring Boot", "Spring Security", "PostgreSQL", "Plaid API", "In App Purchase", "JWT", "OAuth2", "AI API", "AWS SES", "Firebase FCM"],
+    technologies: ["Java 17", "Spring Boot", "Spring Security", "PostgreSQL", "Plaid API", "In App Purchase", "JWT", "OAuth2", "AI API", "AWS SES", "Firebase FCM", "Swagger/OpenAPI"],
     githubUrl: "https://github.com",
     liveUrl: "https://play.google.com/store/apps/details?id=money.budget.planner.tracker",
     highlightColor: "from-cyan-500/20 to-blue-500/20"
@@ -162,7 +162,7 @@ export const projectsData = [
       "Firebase Cloud Messaging notifications.",
       "Challenge progress tracking and subscription management."
     ],
-    technologies: ["Java 21", "Spring Boot", "Firebase FCM", "PostgreSQL", "Spring Security OAuth2", "Docker", "In App Purchase"],
+    technologies: ["Java 21", "Spring Boot", "Firebase FCM", "PostgreSQL", "Spring Security OAuth2", "Docker", "In App Purchase", "Swagger/OpenAPI"],
     githubUrl: "https://github.com",
     liveUrl: "https://play.google.com/store/apps/details?id=free.step.counter",
     highlightColor: "from-indigo-500/20 to-purple-500/20"

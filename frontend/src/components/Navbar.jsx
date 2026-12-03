@@ -1,5 +1,6 @@
-import { Cpu, Mail, Menu, X } from 'lucide-react';
+import { Mail, Menu, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
+import BrandLogo from './BrandLogo';
 
 const navItems = [
   { label: 'Home', href: '#home' },
@@ -53,8 +54,8 @@ export default function Navbar() {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled
-          ? 'bg-slate-950/85 backdrop-blur-md border-b border-slate-800/80 shadow-lg shadow-black/40 py-3.5'
-          : 'bg-transparent py-5'
+        ? 'bg-slate-950/85 backdrop-blur-md border-b border-slate-800/80 shadow-lg shadow-black/40 py-3.5'
+        : 'bg-transparent py-5'
         }`}
     >
       <div className="container-custom flex items-center justify-between md:grid md:grid-cols-[1fr_auto_1fr] md:gap-4">
@@ -62,12 +63,9 @@ export default function Navbar() {
         <a
           href="#home"
           onClick={(e) => handleNavClick(e, '#home')}
-          className="flex items-center gap-2 text-lg font-mono font-bold tracking-tight text-slate-100 hover:text-cyan-400 transition-colors whitespace-nowrap md:justify-self-start"
+          className="md:justify-self-start"
         >
-          <div className="p-1.5 rounded-lg bg-cyan-500/10 border border-cyan-500/30 text-cyan-400">
-            <Cpu className="w-5 h-5" />
-          </div>
-          <span className="text-cyan-400">Mansi Italiya</span>
+          <BrandLogo />
         </a>
 
         {/* Desktop Navigation Links */}
@@ -80,8 +78,8 @@ export default function Navbar() {
                 href={item.href}
                 onClick={(e) => handleNavClick(e, item.href)}
                 className={`px-2.5 lg:px-3.5 xl:px-4 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition-all duration-200 ${isActive
-                    ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 shadow-sm shadow-cyan-500/20'
-                    : 'text-slate-300 hover:text-slate-100 hover:bg-slate-800/50'
+                  ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/40 shadow-sm shadow-cyan-500/20'
+                  : 'text-slate-300 hover:text-slate-100 hover:bg-slate-800/50'
                   }`}
               >
                 {item.label}
@@ -123,8 +121,8 @@ export default function Navbar() {
                   href={item.href}
                   onClick={(e) => handleNavClick(e, item.href)}
                   className={`px-4 py-3 rounded-lg text-sm font-medium transition-all ${isActive
-                      ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30'
-                      : 'text-slate-300 hover:bg-slate-900 hover:text-white'
+                    ? 'bg-cyan-500/20 text-cyan-300 border border-cyan-500/30'
+                    : 'text-slate-300 hover:bg-slate-900 hover:text-white'
                     }`}
                 >
                   {item.label}
